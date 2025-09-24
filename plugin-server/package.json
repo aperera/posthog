@@ -96,7 +96,7 @@
         "tldts": "^6.1.57",
         "uuid": "^9.0.1",
         "v8-profiler-next": "^1.9.0",
-        "vm2": "3.9.18",
+        "vm2": "3.9.19",
         "zod": "^3.24.1"
     },
     "devDependencies": {
